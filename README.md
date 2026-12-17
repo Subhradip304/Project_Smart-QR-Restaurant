@@ -407,7 +407,7 @@ Passionate about building modern web applications, exploring new technologies, a
 
 💻 **GitHub:** [Subhradip304](https://github.com/Subhradip304)
 
-🔗 **LinkedIn:** [Connect with me](YOUR_LINKEDIN_PROFILE_URL)
+🔗 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/subhradip-mandal-25774628a/)
 
 ---
 
