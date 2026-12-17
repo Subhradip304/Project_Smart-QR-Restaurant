@@ -395,3 +395,28 @@ If you find this project interesting or useful, consider giving it a ⭐ on GitH
 **Making restaurant ordering smarter, faster, and simpler.**
 
 </div>
+## 👨‍💻 About the Developer
+
+**Subhradip Mandal**
+
+Computer Science & Engineering Student | Aspiring Full-Stack Developer
+
+Passionate about building modern web applications, exploring new technologies, and solving real-world problems through software development.
+
+📧 **Email:** msubhradip4@gmail.com
+
+💻 **GitHub:** [Subhradip304](https://github.com/Subhradip304)
+
+🔗 **LinkedIn:** [Connect with me](YOUR_LINKEDIN_PROFILE_URL)
+
+---
+
+<div align="center">
+
+**Thanks for visiting my project!**
+
+⭐ If you like this project, don't forget to give it a star on GitHub.
+
+🍽️ *Scan. Order. Enjoy.*
+
+</div>
