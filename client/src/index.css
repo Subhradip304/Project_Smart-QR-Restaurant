@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkelessystemFont, "Segoe UI", sans-serif;
+  --background: 36 100% 98%;
+  --foreground: 222 47% 11%;
+  --primary: 262 83% 58%;
+  --primary-foreground: 0 0% 100%;
+  --card: 0 0% 100%;
+  --secondary: 220 14% 96%;
+  --muted-foreground: 215 16% 47%;
+  --border: 220 13% 91%;
+  color: hsl(var(--foreground));
+  background: hsl(var(--background));
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, textarea { font: inherit; }
+button, a { cursor: pointer; }
+.cart-scroll-region { scrollbar-width: thin; scrollbar-color: #94a3b8 #f1f5f9; scroll-behavior: smooth; overscroll-behavior-y: contain; }
+.cart-scroll-region::-webkit-scrollbar { width: 8px; }
+.cart-scroll-region::-webkit-scrollbar-track { background: #f1f5f9; border-radius: 8px; }
+.cart-scroll-region::-webkit-scrollbar-thumb { background: #94a3b8; border: 2px solid #f1f5f9; border-radius: 8px; }
+.bg-background { background-color: hsl(var(--background)); }
+.text-foreground { color: hsl(var(--foreground)); }
+.text-foreground\/80 { color: hsl(var(--foreground) / .8); }
+.text-muted-foreground { color: hsl(var(--muted-foreground)); }
+.text-primary-foreground { color: hsl(var(--primary-foreground)); }
+.bg-primary { background-color: hsl(var(--primary)); }
+.hover\:bg-primary\/90:hover { background-color: hsl(var(--primary) / .9); }
+.border-border { border-color: hsl(var(--border)); }
+.bg-card\/40 { background-color: hsl(var(--card) / .4); }
+.bg-foreground\/5 { background-color: hsl(var(--foreground) / .05); }
+.custom-checkbox { width: 1rem; height: 1rem; accent-color: hsl(var(--primary)); }
+
+@keyframes fadeSlideIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes slideRightIn { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes testimonialIn { from { opacity: 0; transform: translateY(20px) scale(.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.animate-element { animation: fadeSlideIn .55s cubic-bezier(.22,.61,.36,1) both; }
+.animate-slide-right { animation: slideRightIn .75s cubic-bezier(.22,.61,.36,1) both; }
+.animate-testimonial { animation: testimonialIn .7s cubic-bezier(.22,.61,.36,1) both; }
+.animate-delay-100 { animation-delay: 100ms; } .animate-delay-200 { animation-delay: 200ms; }
+.animate-delay-300 { animation-delay: 300ms; } .animate-delay-400 { animation-delay: 400ms; }
+.animate-delay-500 { animation-delay: 500ms; } .animate-delay-600 { animation-delay: 600ms; }
+.animate-delay-700 { animation-delay: 700ms; } .animate-delay-800 { animation-delay: 800ms; }
+.animate-delay-900 { animation-delay: 900ms; } .animate-delay-1000 { animation-delay: 1000ms; }
+.animate-delay-1200 { animation-delay: 1200ms; } .animate-delay-1400 { animation-delay: 1400ms; }
